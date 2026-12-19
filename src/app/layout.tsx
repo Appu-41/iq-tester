@@ -21,9 +21,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "VibeIQ Scanner — Just for Fun AI Vibe Meter",
+  title: "Your IQ Scanner",
   description:
-    "Snap a selfie or upload a photo for a playful, AI-powered vibe IQ score, badge title, and witty Hinglish roast. Strictly for entertainment!",
+    "Snap a selfie or upload a photo for a savage Hinglish roast and your IQ score.",
 };
 
 export const viewport: Viewport = {

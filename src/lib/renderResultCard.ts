@@ -139,10 +139,10 @@ export async function renderResultCardBlob(
   ctx.textAlign = "left";
   ctx.font = '700 42px "Space Grotesk", sans-serif';
   ctx.fillStyle = "#FFFFFF";
-  ctx.fillText("VibeIQ", 104, 134);
-  const vibeWidth = ctx.measureText("VibeIQ").width;
+  ctx.fillText("Your IQ", 104, 134);
+  const brandWidth = ctx.measureText("Your IQ").width;
   ctx.fillStyle = tier.accent;
-  ctx.fillText(" Scanner", 104 + vibeWidth, 134);
+  ctx.fillText(" Scanner", 104 + brandWidth, 134);
 
   // Scan ID pill
   ctx.font = '600 22px "JetBrains Mono", monospace';

@@ -45,11 +45,11 @@ export function ScannerHeader({ phase }: ScannerHeaderProps) {
         </div>
         <div className="leading-tight">
           <h1 className="font-display text-lg font-bold tracking-tight text-white">
-            Vibe<span className="text-cyan-300">IQ</span>{" "}
+            Your <span className="text-cyan-300">IQ</span>{" "}
             <span className="font-medium text-slate-300">Scanner</span>
           </h1>
-          <p className="font-mono text-[10px] tracking-[0.18em] text-slate-400 uppercase">
-            Entertainment Bio-Scan
+          <p className="font-mono text-[10px] tracking-[0.06em] text-slate-400">
+            Abh pata chalega tujhe teri aukat
           </p>
         </div>
       </div>
