@@ -1,0 +1,141 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-display), "Space Grotesk", sans-serif;
+  --font-sans: var(--font-sans), "Inter", sans-serif;
+  --font-mono: var(--font-mono), "JetBrains Mono", monospace;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+.bg-cyber-grid {
+  background-color: #060913;
+  background-image:
+    radial-gradient(circle at 50% -10%, rgba(0, 240, 255, 0.16), transparent 45%),
+    radial-gradient(circle at 85% 95%, rgba(168, 85, 247, 0.14), transparent 45%),
+    radial-gradient(rgba(148, 163, 184, 0.14) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 24px 24px;
+}
+
+@keyframes laserSweep {
+  0% {
+    top: 4%;
+    opacity: 0.9;
+  }
+  50% {
+    top: 93%;
+    opacity: 1;
+  }
+  100% {
+    top: 4%;
+    opacity: 0.9;
+  }
+}
+
+@keyframes laserTrail {
+  0% {
+    transform: translateY(-25%);
+  }
+  50% {
+    transform: translateY(25%);
+  }
+  100% {
+    transform: translateY(-25%);
+  }
+}
+
+@keyframes reticleSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes reticleSpinReverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes scanProgress {
+  0% {
+    width: 6%;
+  }
+  45% {
+    width: 58%;
+  }
+  80% {
+    width: 86%;
+  }
+  100% {
+    width: 97%;
+  }
+}
+
+@keyframes resultReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.97);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes pulseRing {
+  0%,
+  100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
+
+.animate-laser-sweep {
+  animation: laserSweep 1.65s ease-in-out infinite;
+}
+
+.animate-laser-trail {
+  animation: laserTrail 1.65s ease-in-out infinite;
+}
+
+.animate-reticle-spin {
+  animation: reticleSpin 9s linear infinite;
+}
+
+.animate-reticle-spin-reverse {
+  animation: reticleSpinReverse 6s linear infinite;
+}
+
+.animate-scan-progress {
+  animation: scanProgress 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-result-reveal {
+  animation: resultReveal 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-pulse-ring {
+  animation: pulseRing 2.2s ease-in-out infinite;
+}
+
+.scanlines {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgba(0, 240, 255, 0.04) 0px,
+    rgba(0, 240, 255, 0.04) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+}
